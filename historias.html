@@ -5,8 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Historias de Chacarita - Archivo Vivo</title>
     <link rel="stylesheet" href="historiasc.css">
+    <style>
+        /* Header styles copied from fenomeno.html (minimal subset) */
+        .fixed-header-container {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100vw; height: 75px;
+            background-image: url('assets/images/header-bg.png?v=1');
+            background-size: 100% 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: 1000;
+            display: flex; justify-content: center;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.05);
+            transform: scale(1);
+            transform-origin: top center;
+            overflow: hidden;
+        }
+        .header-inner { position: relative; width: 100%; max-width: 1440px; height: 100%; padding: 0 20px; }
+        .logo { position: absolute; left: 23px; top: 50%; transform: translateY(-50%); font-family: 'Thermal VF', sans-serif; font-size: 35.75px; font-style: italic; font-weight: 400; line-height: 0; color: black; font-variation-settings: 'opsz' 500; }
+        .header-title { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-family: 'Thermal VF', sans-serif; font-size: 35.75px; font-style: italic; font-weight: 400; line-height: 0; color: black; font-variation-settings: 'opsz' 500; }
+        .volver-top { position: absolute; right: 35px; top: 50%; transform: translateY(-50%); font-family: 'Thermal VF', sans-serif; font-size: 24px; font-style: italic; font-weight: 400; text-transform: uppercase; color: black; text-decoration: none; border-bottom: 1px solid black; line-height: 1; cursor: pointer; transition: all 0.2s ease; }
+        .volver-top:hover { font-weight: 700; border-bottom: 2px solid black; }
+        .header-line { position: absolute; bottom: 0; left: -2px; width: 1442px; height: 1px; overflow: hidden; }
+    </style>
 </head>
 <body>
+    <div class="fixed-header-container">
+        <div class="header-inner">
+            <div class="logo">Archivo vivo</div>
+            <div class="header-title">Historias</div>
+            <a href="index.html" class="volver-top">VOLVER</a>
+            <div class="header-line">
+                <img src="http://localhost:3845/assets/imgVector183.png" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </div>
 
     <div class="background-locked">
         <img src="assets/images/ye.png" alt="Fondo texturizado">
@@ -14,9 +48,7 @@
 
     <div class="container">
         
-         <a href="index.html" class="back-link">
-            <img src="assets/images/back2.png" alt="back-link">
-        </a>
+        
         <div class="left-section">
             <div class="screen-frame">
                 <div class="screen-content">
@@ -42,9 +74,7 @@
                     <img id="screen-hover-layer" class="hover-screen-png" alt="Detalle flotante" />
                 </div>
             </div>
-            <div class="side-text">
-                <p>En los detalles cotidianos se revela el pulso de Chacarita. Las rejas, los carteles escritos a mano y las superficies oxidadas guardan la memoria del barrio, una estética nacida del uso, del paso del tiempo y del hacer colectivo. </p>
-            </div>
+            
         </div>
 
         <section class="gallery-right">
